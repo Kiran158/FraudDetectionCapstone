@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+openpyxl
+python-dotenv
+pydantic-settings
+joblib 
